@@ -51,7 +51,7 @@ heart-disease-prediction/
 ## How to Run
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/heart-disease-prediction.git
+git clone https://github.com/twisha24/heart-disease-prediction.git
 cd heart-disease-prediction
 pip install -r requirements.txt
 streamlit run app.py
@@ -84,4 +84,5 @@ This project is for educational purposes only and not a substitute for medical a
 
 ## Author
 
-Vasu Sharma
+Twisha Rastogi
+
